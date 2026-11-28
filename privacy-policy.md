@@ -44,7 +44,7 @@ The current version of the App does not request Android's internet permission, s
 | Permission | Why it is needed | What it does **not** do |
 |---|---|---|
 | **Display over other apps** (`SYSTEM_ALERT_WINDOW`) | To draw your little gods on top of other apps, which is the App's main feature. | It cannot read, record, capture or interact with the content of other apps or your screen. |
-| **Notifications** (`POST_NOTIFICATIONS`), optional | To show the ongoing "little gods on screen" notification, the morning blessing and festival wishes. | No marketing or third-party notifications. You can refuse or turn this off at any time. |
+| **Notifications** (`POST_NOTIFICATIONS`), optional | To show the ongoing "little gods on screen" notification, the morning blessing, festival wishes and a few gentle reminders a day. These are scheduled on your phone; nothing is sent from a server. | No marketing or third-party notifications. You can refuse or turn this off at any time. |
 | **Foreground service** (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE`) | To keep the little gods floating while you use other apps, with a visible notification so you can rest or turn them off. | It does not monitor your activity. |
 | **Run at startup** (`RECEIVE_BOOT_COMPLETED`) | Only if you turn on "Start when the phone turns on", to bring the little gods back after a restart. | Nothing else. |
 | **Vibration** (`VIBRATE`) | A light tap of haptic feedback when you pick up a little god. | Nothing else. |
